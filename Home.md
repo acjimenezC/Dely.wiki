@@ -3,8 +3,8 @@
 Deli is a web app that helps users find restaurants based on their preferences. It offers personalized recommendations and highlights new or lesser-known places, making it easier to decide where to eat. It also helps restaurants gain visibility through user reviews.
 
 
-“¿Alguna vez te ha pasado que tienes hambre… pero no sabes dónde comer? Pasas minutos en redes sociales, te confundes con tantas opciones y al final terminas en el mismo lugar de siempre.”
+Have you ever been hungry but had no idea where to eat? You spend minutes scrolling through social media, get overwhelmed by too many options, and end up going to the same place as always.
 
-“Por eso nace Dely, una página web creada por nostros que hace el trabajo por ti. Solo eliges tus preferencias y Dely te muestra las mejores opciones cerca de ti, con menús claros y reseñas reales. ¡Descubrir nuevos restaurantes nunca fue tan fácil!”
+That’s why we created Dely, a website that does the work for you. Just choose your preferences, and Dely shows you the best options nearby, with clear menus and real reviews. Discovering new restaurants has never been easier!
 
-“Y lo mejor: tú ganas puntos por dejar reseñas y los canjeas por descuentos, mientras los restaurantes obtienen más visibilidad y clientes. Todos ganan. Dely: deja que tu próxima comida te encuentre a ti.”
+And the best part: you earn points for leaving reviews and redeem them for discounts, while restaurants gain more visibility and customers. Everyone wins. Dely: let your next meal find you.
