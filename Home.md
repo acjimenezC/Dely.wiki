@@ -1,6 +1,5 @@
 
 ![imagenDely](https://github.com/user-attachments/assets/9215f5df-a13d-4aef-813a-e4fe0a791b4b)
-l)
 # Welcome to the Deli wiki!
 
 Dely is a web app that helps users find restaurants based on their preferences. It offers personalized recommendations and highlights new or lesser-known places, making it easier to decide where to eat. It also helps restaurants gain visibility through user reviews.
