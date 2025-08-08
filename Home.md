@@ -11,7 +11,7 @@ That’s why we created Dely, a website that does the work for you. Just choose 
 
 And the best part: you earn points for leaving reviews and redeem them for discounts, while restaurants gain more visibility and customers. Everyone wins. Dely: let your next meal find you.
 
-# functional requirements
+# Requirements
 
 1. FR01 – The system shall provide the user with the ability to register by entering a unique username, an email address, and a password.
 
