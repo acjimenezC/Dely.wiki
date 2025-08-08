@@ -13,22 +13,22 @@ And the best part: you earn points for leaving reviews and redeem them for disco
 
 # Requirements
 
-1. FR01 – The system shall provide the user with the ability to register by entering a unique username, an email address, and a password.
+1. The system shall provide the user with the ability to register by entering a unique username, an email address, and a password.
 
-2. FR02 – The system shall validate the user's credentials during login and grant full access if correct; otherwise, it shall only allow viewing of the page.
+2. The system shall validate the user's credentials during login and provide access to all available activities; otherwise, it will only allow viewing of the page.
 
-3. FR07 – The system shall provide the user with the ability to filter restaurants by location, food category, and rating.
+3. The system shall provide the user with the ability to recover their account via password reset functionality using the registered email.
 
-4. FR09 – The system shall display a detailed restaurant profile including name, description, address, photos, reviews, and available promotions.
+4. The system shall display a list of restaurants including name, cuisine type, average rating, and a thumbnail image.
 
-5. FR10 – The system shall provide the user with the ability to submit a review including a rating between 1 and 5 stars and a comment.
+5. The system shall provide the user with the ability to filter restaurants by location, food category, and rating.
 
-6. FR12 – The system shall calculate and display the average rating of each restaurant based on submitted user reviews.
+6. The system shall display a detailed restaurant profile including name, description, address, photos, reviews, and available promotions.
 
-7. DB-IC01 – All reviews must be linked to valid users and restaurants.
+7. The system shall provide the user with the ability to submit a review including a rating between 1 and 5 stars and a comment.
 
-8. DB-IC03 – Ratings must strictly be within the 1–5 range.
+8. The system shall calculate and display the average rating of each restaurant based on submitted user reviews.
 
-9. FR20 – The system shall display all pages correctly on mobile phones, tablets, and desktop browsers without losing access to any main features.
+9. The system shall provide the user with the ability to redeem their points for available discounts offered by participating restaurants.
 
-10. DB-DR01 – User, review, and points data must be retained even if the user stops using the platform, for statistical and historical consistency.
+10. The system shall display all pages correctly on mobile phones, tablets, and desktop browsers without losing access to any main features.
