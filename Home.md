@@ -11,6 +11,23 @@ That’s why we created Dely, a website that does the work for you. Just choose 
 
 And the best part: you earn points for leaving reviews and redeem them for discounts, while restaurants gain more visibility and customers. Everyone wins. Dely: let your next meal find you.
 
+# Objective
+The main objective of the Dely platform is to provide an intuitive, fast, and reliable web application that connects users with restaurants, allowing them to discover, review, and rate dining options. The system aims to enhance the customer experience by offering personalized recommendations, a transparent review system, and a points-based rewards program that benefits both users and restaurant owners.
+
+Specifically, the platform seeks to:
+
+Facilitate user interaction by enabling account creation, profile management, and secure authentication.
+
+Improve restaurant visibility through detailed profiles, menus, promotions, and analytics for business owners.
+
+Provide efficient search and filtering so users can quickly find restaurants by location, cuisine type, or rating.
+
+Promote engagement with a review and rating system that rewards users through a points redemption mechanism.
+
+Ensure accessibility and responsiveness across mobile devices, tablets, and desktop browsers.
+
+By achieving these goals, Dely positions itself as a bridge between food lovers and restaurant businesses, fostering trust, transparency, and mutual growth in the dining industry.
+
 # Functional Requirements
 
 1. The system shall provide the user with the ability to register by entering a unique username, an email address, and a password.
