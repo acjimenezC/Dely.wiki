@@ -1,7 +1,7 @@
 
 # Welcome to the Deli wiki!
 
-Deli is a web app that helps users find restaurants based on their preferences. It offers personalized recommendations and highlights new or lesser-known places, making it easier to decide where to eat. It also helps restaurants gain visibility through user reviews.
+Dely is a web app that helps users find restaurants based on their preferences. It offers personalized recommendations and highlights new or lesser-known places, making it easier to decide where to eat. It also helps restaurants gain visibility through user reviews.
 
 
 Have you ever been hungry but had no idea where to eat? You spend minutes scrolling through social media, get overwhelmed by too many options, and end up going to the same place as always.
