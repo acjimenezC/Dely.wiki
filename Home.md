@@ -32,13 +32,3 @@ And the best part: you earn points for leaving reviews and redeem them for disco
 9. FR20 – The system shall display all pages correctly on mobile phones, tablets, and desktop browsers without losing access to any main features.
 
 10. DB-DR01 – User, review, and points data must be retained even if the user stops using the platform, for statistical and historical consistency.
-
-
-
-
-
-
-
-
-
-Ask ChatGPT
