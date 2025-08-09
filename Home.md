@@ -28,7 +28,10 @@ Ensure accessibility and responsiveness across mobile devices, tablets, and desk
 
 By achieving these goals, Dely positions itself as a bridge between food lovers and restaurant businesses, fostering trust, transparency, and mutual growth in the dining industry.
 
-# Functional Requirements
+# 3. Specific requirements 
+
+# 3.1 Functions
+ Functional Requirements
 
 1. The system shall provide the user with the ability to register by entering a unique username, an email address, and a password.
 
