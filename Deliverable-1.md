@@ -2,7 +2,7 @@
 ## 1.1. Product perspective
 **Dely** is a web application developed using Django. Its main goal is to help people decide where to eat by showing quality restaurant options and giving visibility to new local businesses. The platform works independently, but in the future it could be connected to external services like Google Maps or social media.
 
-**a) System interfaces**
+###**a) System interfaces**
 At this stage, the system doesn’t rely on external systems. However, it could integrate with external APIs (e.g., Google Maps or Instagram) to show maps or share reviews in the future.
 
 **b) User interfaces**
