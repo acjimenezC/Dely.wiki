@@ -2,10 +2,10 @@
 ## 1.1. Product perspective
 **Dely** is a web application developed using Django. Its main goal is to help people decide where to eat by showing quality restaurant options and giving visibility to new local businesses. The platform works independently, but in the future it could be connected to external services like Google Maps or social media.
 
-### **a) System interfaces**
+ **a) System interfaces**:
 At this stage, the system doesn’t rely on external systems. However, it could integrate with external APIs (e.g., Google Maps or Instagram) to show maps or share reviews in the future.
 
-**b) User interfaces**
+**b) User interfaces**:
 Users will interact with the system through a responsive website that works on both desktop and mobile devices. Key screens include:
 - Sign up/login
 - Restaurant listing
@@ -13,20 +13,20 @@ Users will interact with the system through a responsive website that works on b
 - Points system
 - User profile
 
-**c) Hardware interfaces**
+**c) Hardware interfaces**:
 No special hardware is needed. The system will be accessible from any device with an internet connection and a modern web browser.
 
-**d) Software interfaces**
+**d) Software interfaces**:
 - **Backend:** Django  
 - **Frontend:** Django templates with HTML, CSS, and some JavaScript  
 - **Database:** Relational database compatible with Django  
 - Future possibility: REST API for a mobile version
 
-**e) Communications interfaces**
+**e) Communications interfaces**:
 The system will use the HTTP/HTTPS protocol for all communication between the frontend and backend.  
 If APIs are used, they will follow the REST standard, and all sensitive information will be encrypted using HTTPS.
 
-### f) Memory
+**f) Memory**:
 The application will store:
 - User data (accounts, points, activity history)
 - Restaurant data (name, description, location, pictures)
@@ -34,12 +34,12 @@ The application will store:
 
 All of this will be handled using a relational database.
 
-** g) Operations**
+**g) Operations**:
 The system will be available **24/7** and deployed to a cloud platform.  
 Basic maintenance tasks and data backups will be implemented.  
 Admin users will have special permissions to manage restaurants and moderate reviews.
 
-** h) Site adaptation requirements**
+**h) Site adaptation requirements**:
 The system should adapt to different cities or regions by showing localized content.  
 Django's built-in internationalization features could be used in the future to support multiple languages.
 
@@ -48,7 +48,7 @@ Django's built-in internationalization features could be used in the future to s
 ## 1.2 Product Functions
 The main functions of **Dely** are focused on helping users find quality places to eat and encouraging new restaurants to grow through visibility and customer reviews. The system is designed to be user-friendly and efficient.
 
-** Key product functions:**
+**Key product functions:**:
 - **User registration and login:** Users can create an account, log in, and manage their personal profile.
 - **Restaurant browsing and filtering:** Explore restaurants by location, food type, or rating.
 - **Detailed restaurant view:** Each restaurant has a profile page with description, location, photos, reviews, and discounts.
@@ -67,19 +67,19 @@ The **Dely** application is designed for three main types of users:
 2. Restaurant owners  
 3. System administrators
 
-** General Users**
+**General Users**:
 - **Age:** Mostly teenagers and young adults
 - **Education level:** High school or higher
 - **Technical experience:** Basic browser use
 - **Devices:** Mainly smartphones, but also desktop
 - **Interests:** Discovering new places, writing reviews, earning discounts
 
-** Restaurant Owners**
+**Restaurant Owners**:
 - **Profile:** Adults managing food businesses
 - **Technical knowledge:** Basic internet use
 - **Motivation:** Gain visibility, attract customers, get feedback
 
-** System Administrators**
+**System Administrators**:
 - **Profile:** Development team or maintenance staff
 - **Technical level:** Advanced, able to manage content, moderate reviews, and solve issues
 
@@ -87,47 +87,47 @@ The **Dely** application is designed for three main types of users:
 
 ## 1.4 Limitations
 
-** a) Regulatory policies**
+**a) Regulatory policies**:
 - Comply with **Habeas Data** (Colombia) or **GDPR** (Europe).
 - Clear terms of service and privacy policy.
 
-** b) Hardware limitations**
+**b) Hardware limitations**:
 - No specialized hardware required.
 - Performance may vary on older devices.
 
-** c) Interfaces to other applications**
+**c) Interfaces to other applications**:
 Future integrations may include:
 - Google Maps for locations.
 - Social media APIs (Instagram, Facebook).
 - Online payment services.  
 Integrations depend on third-party policies.
 
-** d) Parallel operation**v
+**d) Parallel operation**:
 - Supports concurrent user sessions without performance loss.
 
-** e) Audit functions (future versions)**
+**e) Audit functions (future versions)**:
 - Log suspicious activity.
 - Track profile changes.
 - Analyze system usage for security and performance.
 
-** f) Control functions**
+**f) Control functions**:
 - Admins can remove offensive content, suspend/modify accounts, and change system settings.
 
-** g) Signal handshake protocols**
+**g) Signal handshake protocols**:
 - Uses standard HTTP/HTTPS.
 - APIs follow REST with standard response codes (`200 OK`, `401 Unauthorized`, `404 Not Found`).
 
-** h) Quality requirements**
+**h) Quality requirements**:
 - Page load: under 2 seconds.
 - Availability: 99% monthly uptime.
 
-** i) Criticality of the application**
+**i) Criticality of the application**:
 - Not a critical system but must:
   - Ensure data integrity and privacy.
   - Provide smooth user experience.
   - Manage points and rewards fairly.
 
-** j) Safety and security considerations**
+**j) Safety and security considerations**:
 - Protection against:
   - SQL Injection
   - XSS
@@ -135,7 +135,7 @@ Integrations depend on third-party policies.
 - Use HTTPS for all communication.
 - Passwords encrypted with **bcrypt** or equivalent.
 
-** k) Physical/mental considerations**
+**k) Physical/mental considerations**:
 - Accessibility features:
   - Proper color contrast.
   - Screen reader compatibility.
@@ -146,7 +146,7 @@ Integrations depend on third-party policies.
 
 ## 3.1 Functions
 
-** Functional Requirements**
+**Functional Requirements**:
 
 1. The system shall provide the user with the ability to register by entering a unique username, an email address, and a password.
 
@@ -168,7 +168,7 @@ Integrations depend on third-party policies.
 
 10. The system shall display all pages correctly on mobile phones, tablets, and desktop browsers without losing access to any main features.
 
-** Non-Functional Requirements**
+**Non-Functional Requirements**:
 
 1. The system shall allow a new user to complete the registration process within 2 minutes in 90% of usability tests.
 
@@ -189,3 +189,4 @@ Integrations depend on third-party policies.
 9. If a user account is deleted, their reviews will not be erased but instead marked as "anonymous" or inactive.
 
 10. System usage logs (such as points history or activity) must be stored for at least 2 years for audit and analysis purposes.
+***
