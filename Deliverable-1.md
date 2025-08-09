@@ -145,7 +145,8 @@ Integrations depend on third-party policies.
 # 3. Specific requirements 
 
 ## 3.1 Functions
-### Functional Requirements
+
+** Functional Requirements**
 
 1. The system shall provide the user with the ability to register by entering a unique username, an email address, and a password.
 
@@ -167,7 +168,7 @@ Integrations depend on third-party policies.
 
 10. The system shall display all pages correctly on mobile phones, tablets, and desktop browsers without losing access to any main features.
 
-### Non-Functional Requirements
+** Non-Functional Requirements**
 
 1. The system shall allow a new user to complete the registration process within 2 minutes in 90% of usability tests.
 
