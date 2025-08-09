@@ -26,7 +26,7 @@ No special hardware is needed. The system will be accessible from any device wit
 The system will use the HTTP/HTTPS protocol for all communication between the frontend and backend.  
 If APIs are used, they will follow the REST standard, and all sensitive information will be encrypted using HTTPS.
 
-** f) Memory**
+**f) Memory**
 The application will store:
 - User data (accounts, points, activity history)
 - Restaurant data (name, description, location, pictures)
