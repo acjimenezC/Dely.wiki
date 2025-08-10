@@ -144,7 +144,7 @@ Integrations depend on third-party policies.
 
 # 3. Specific requirements
 
- # 3.1 Functions
+ ## 3.1 Functions
 
 a) User Management:  
 - The system shall provide the user with the ability to register by entering a unique username, an email address, and a password.  
@@ -179,7 +179,7 @@ f) Recommendations & Responsiveness:
 - The system shall display all pages correctly on mobile phones, tablets, and desktop browsers without losing access to any main features.  
 
 
-# 3.2 Usability Requirements
+## 3.2 Usability Requirements
 
 a) Registration Speed:  
 - The system shall allow a new user to complete the registration process within 2 minutes in 90% of the usability tests.  
