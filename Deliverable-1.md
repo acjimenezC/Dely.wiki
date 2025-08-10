@@ -143,73 +143,56 @@ Integrations depend on third-party policies.
   - Minimal visual clutter or distracting animations.
 
 # 3. Specific requirements
- 
-# 3.1 Functions
 
-## 👤 User Management
-| Requirement |
-|-------------|
-| The system shall provide the user with the ability to register by entering a unique username, an email address, and a password. |
-| The system will validate the user's credentials during login and provide access to all available activities. Otherwise, it will only allow viewing of the page. |
-| The system shall provide the user with the ability to edit their personal profile, including a profile picture, a bio, and contact preferences. |
-| The system shall provide the user with the ability to recover their account via password reset functionality using the registered email. |
-| The system shall provide the user with the ability to log out from any page where they are authenticated. |
+ # 3.1 Functions
 
----
+a) User Management:  
+- The system shall provide the user with the ability to register by entering a unique username, an email address, and a password.  
+- The system will validate the user's credentials during login and provide access to all available activities. Otherwise, it will only allow viewing of the page.  
+- The system shall provide the user with the ability to edit their personal profile, including a profile picture, a bio, and contact preferences.  
+- The system shall provide the user with the ability to recover their account via password reset functionality using the registered email.  
+- The system shall provide the user with the ability to log out from any page where they are authenticated.  
 
-## 🍽️ Restaurant Listings & Search
-| Requirement |
-|-------------|
-| The system shall display a list of restaurants including name, cuisine type, average rating, and a thumbnail image. |
-| The system shall provide the user with the ability to filter restaurants by location, food category, and rating. |
-| The system shall provide the user with the ability to search for restaurants using a search bar with name-based autocomplete. |
+b) Restaurant Listings & Search:  
+- The system shall display a list of restaurants including name, cuisine type, average rating, and a thumbnail image.  
+- The system shall provide the user with the ability to filter restaurants by location, food category, and rating.  
+- The system shall provide the user with the ability to search for restaurants using a search bar with name-based autocomplete.  
 
----
+c) Restaurant Details & Reviews:  
+- The system shall display a detailed restaurant profile including name, description, address, photos, reviews, and available promotions.  
+- The system shall provide the user with the ability to submit a review including a rating between 1 and 5 stars and a comment.  
+- The system shall provide the user with the ability to edit or delete their own reviews.  
+- The system shall calculate and display the average rating of each restaurant based on submitted user reviews.  
 
-## ⭐ Restaurant Details & Reviews
-| Requirement |
-|-------------|
-| The system shall display a detailed restaurant profile including name, description, address, photos, reviews, and available promotions. |
-| The system shall provide the user with the ability to submit a review including a rating between 1 and 5 stars and a comment. |
-| The system shall provide the user with the ability to edit or delete their own reviews. |
-| The system shall calculate and display the average rating of each restaurant based on submitted user reviews. |
+d) Points & Rewards System:  
+- After a valid review submission, the system shall assign points to the user.  
+- The system shall provide the user with the ability to view their current points and the history of point-earning actions.  
+- The system shall provide the user with the ability to redeem their points for available discounts offered by participating restaurants.  
 
----
+e) Restaurant Owner Features:  
+- The system shall provide business owners with the ability to register a restaurant by submitting business information and uploading images.  
+- The system shall provide restaurant owners with the ability to edit their restaurant profile including menus, description, and contact information.  
+- The system shall display analytics to restaurant owners including number of views, reviews, and rating trends.  
 
-## 🎁 Points & Rewards System
-| Requirement |
-|-------------|
-| After a valid review submission, the system shall assign points to the user. |
-| The system shall provide the user with the ability to view their current points and the history of point-earning actions. |
-| The system shall provide the user with the ability to redeem their points for available discounts offered by participating restaurants. |
+f) Recommendations & Responsiveness:  
+- The system shall suggest restaurants to the user based on location and previous interactions.  
+- The system shall display all pages correctly on mobile phones, tablets, and desktop browsers without losing access to any main features.  
 
----
-
-## 🏪 Restaurant Owner Features
-| Requirement |
-|-------------|
-| The system shall provide business owners with the ability to register a restaurant by submitting business information and uploading images. |
-| The system shall provide restaurant owners with the ability to edit their restaurant profile including menus, description, and contact information. |
-| The system shall display analytics to restaurant owners including number of views, reviews, and rating trends. |
-
----
-
-## 📍 Recommendations & Responsiveness
-| Requirement |
-|-------------|
-| The system shall suggest restaurants to the user based on location and previous interactions. |
-| The system shall display all pages correctly on mobile phones, tablets, and desktop browsers without losing access to any main features. |
-
----
 
 # 3.2 Usability Requirements
 
-| Requirement |
-|-------------|
-| The system shall allow a new user to complete the registration process within 2 minutes in 90% of the usability tests. |
-| The system shall display restaurant search results within 3 seconds after entering a search term in at least 90% of cases. |
-| The system shall be usable from mobile devices with all core functionalities available and no horizontal scrolling in standard resolutions. |
-| The system shall provide intuitive navigation such that at least 85% of first-time users can locate the restaurant review section without external help. |
-| The system shall provide visual feedback (loading indicators, confirmation messages) for user actions within 1 second in at least 95% of cases. |
+a) Registration Speed:  
+- The system shall allow a new user to complete the registration process within 2 minutes in 90% of the usability tests.  
 
+b) Search Performance:  
+- The system shall display restaurant search results within 3 seconds after entering a search term in at least 90% of cases.  
+
+c) Mobile Usability:  
+- The system shall be usable from mobile devices with all core functionalities available and no horizontal scrolling in standard resolutions.  
+
+d) Navigation Intuitiveness:  
+- The system shall provide intuitive navigation such that at least 85% of first-time users can locate the restaurant review section without external help.  
+
+e) Visual Feedback:  
+- The system shall provide visual feedback (loading indicators, confirmation messages) for user actions within 1 second in at least 95% of cases.  
 
