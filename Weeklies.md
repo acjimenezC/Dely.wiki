@@ -7,23 +7,34 @@
 
 <details>
   <summary>Andres Toro</summary>
-1. With my team, we discussed several options for the project in class, agreeing to work on the "dely" project for the rest of the semester.
 
-2. I'm going to meet with my team and we'll start gathering ideas for the development of the project.
+1. Defined the initial project scope.
 
-3. The only obstacle we encountered was the selection of ideas, since we had to take into account many possibilities that could affect the development of the project in the future.
+2. Created repository and base structure.
+
+3. None.
  
 </details>
 
 <details>
   <summary>Fabian Buritica</summary>
-  
+
+1. Researched Django.
+
+2. Set up local development environment.
+
+3. None.
   
 </details>
 
 <details>
   <summary>Anyela Jimenez</summary>
   
+1. Researched references and analyzed similar apps.
+
+2. Drafted the initial SRS document.
+
+3. None.
  
 </details>
 
@@ -31,23 +42,34 @@
 
 <details>
   <summary>Andres Toro</summary>
-1. We finished choosing the main ideas of the project, the objective, its functions and how we were going to carry it out.
 
-2. Now that we have a clear idea of the project, i am going to focus on the project vision board.
+1. Created the initial repository structure.
 
-3. Yes, thanks to the vision board and feedback from the teacher, we were able to realize several flaws in our vision of the product and we had to correct them.
+2. Helped define the logical database design.
+
+3. Lack of clarity in some requirements.
  
 </details>
 
 <details>
   <summary>Fabian Buritica</summary>
-  
+
+1. Ran initial tests with Django.
+
+2. Defined database models and relationships.
+
+3. None.
   
 </details>
 
 <details>
   <summary>Anyela Jimenez</summary>
-  
+
+1. Advanced the SRS document.
+
+2. Completed functions and usability sections.
+
+3. Delays in receiving technical information from the team.
  
 </details>
 
@@ -55,47 +77,69 @@
 
 <details>
   <summary>Andres Toro</summary>
-1. In class we worked on an activity to help us better understand how GitHub works and connect it to the project.
 
-2. I will start working on the project and finish deliverable. Thanks to what we learned last class, we can work more comfortably on the project.
+1. Finalized database models and relationships.
 
-3. Yes, I have to adapt to Django, since I had not used it before and it is with that language that we have to develop the project. To solve this I have to start investigating how Django works.
- 
+2. Started development of the main application.
+
+3. Needed adjustments in some database fields.
+
 </details>
 
 <details>
   <summary>Fabian Buritica</summary>
   
+1. Configured the database and created Django models.
+
+2. Implemented initial views and routes.
+
+3. Limited time to code due to other courses.
   
 </details>
 
 <details>
   <summary>Anyela Jimenez</summary>
+
+1. Coordinated the team to start development.
+
+2. Worked on the initial frontend layout.
+
+3. Learning new design tools and adapting to workflow.
   
- 
 </details>
 
 ## Week 04 (August 13)
 
 <details>
   <summary>Andres Toro</summary>
-1. I started working on the main page of the website we are developing and at the same time creating a database where we will store information about restaurants, users, points, etc.
 
-2. We will start with the planning of sprint 2 and continue moving forward with the development of the database and the website.
+1. Reviewed the initial main code.
 
-3. Yes, due to several external factors, I was unable to fully work on the project, resulting in me not completing the tasks assigned to me.
+2. Organized pending tasks for continued development.
+
+3. Uncertainty about the best structure for some functions.
  
 </details>
 
 <details>
   <summary>Fabian Buritica</summary>
   
+1. Ran small tests for database connection.
+
+2. Fixed minor details in models and routes.
+
+3. Limited time to work on programming.
   
 </details>
 
 <details>
   <summary>Anyela Jimenez</summary>
   
+1. Made small adjustments to the frontend layout.
+
+2. Reviewed basic screens and UI elements.
+
+3. Waiting for backend definitions to continue integration.
  
 </details>
 
