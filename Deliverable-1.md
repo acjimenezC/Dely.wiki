@@ -142,6 +142,26 @@ Integrations depend on third-party policies.
   - Keyboard navigation.
   - Minimal visual clutter or distracting animations.
 
+# 2. References
+
+a) Sample input/output formats, descriptions of cost analysis studies, or results of user surveys:
+Although no formal surveys have been conducted, the idea for this project comes from common user experiences when trying to find good places to eat. It was observed that recommendations on platforms like Google or TikTok are not always reliable or helpful. As for system input/output, users will enter filters such as food type or location, and the system will return a list of recommended restaurants based on reviews, ratings, and personal preferences.
+
+b) Supporting or background information that can help the readers of the SRS:
+One of the main motivations behind the project is that many current platforms do not give visibility to new or small restaurants, which limits their chances of growth. On the other hand, many users end up choosing restaurants randomly or rely on social media, which does not always reflect quality. This system aims to address both issues, offering a fairer option for businesses and a more useful tool for users. Some concepts were inspired by platforms like TripAdvisor, but adapted to be simpler and more focused on local needs.
+
+c) A description of the problems to be solved by the software:
+Users don’t know where to eat or rely on unreliable recommendations.
+
+
+New or small restaurants lack visibility and struggle to attract customers.
+
+
+There is no simple and direct tool for finding good food options without jumping between different apps or social media platforms.
+
+d) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements:
+ At the moment, there are no special installation requirements. However, the application is intended to be hosted in the cloud so that users can access it from any device. It’s also important to ensure proper handling of user data, especially when registering or leaving reviews. In the future, APIs might be implemented to integrate with map systems or social networks, so these possibilities should be considered in the system’s architecture.
+
 # 3. Specific requirements
 
  ## 3.1 Functions
