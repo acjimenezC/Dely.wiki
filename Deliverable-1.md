@@ -144,7 +144,7 @@ Integrations depend on third-party policies.
 
 # 3. Specific requirements
  
-# 3.1 Functions
+## 3.1 Functions
  User Management
 FR01. The system shall provide the user with the ability to register by entering a unique username, an email address, and a password.
 FR02. The system will validate the user's credentials during login and provide access to all available activities. Otherwise, it will only allow viewing of the page.
@@ -172,7 +172,7 @@ FR18. The system shall display analytics to restaurant owners including number o
 FR19. The system shall suggest restaurants to the user based on location and previous interactions.
 FR20. The system shall display all pages correctly on mobile phones, tablets, and desktop browsers without losing access to any main features.
 
-3.2. Usability requirements
+## 3.2. Usability requirements
 UR01. The system shall allow a new user to complete the registration process within 2 minutes in 90% of the usability tests.
 UR02. The system shall display restaurant search results to the user within 3 seconds after entering a search term in at least 90% of cases.
 UR03. The system shall be usable from mobile devices with all core functionalities available and no horizontal scrolling in standard resolutions.
