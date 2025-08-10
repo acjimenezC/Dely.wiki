@@ -146,53 +146,141 @@ Integrations depend on third-party policies.
 
  ## 3.1 Functions
 
-a) User Management:  
+**a) User Management**:  
 - The system shall provide the user with the ability to register by entering a unique username, an email address, and a password.  
 - The system will validate the user's credentials during login and provide access to all available activities. Otherwise, it will only allow viewing of the page.  
 - The system shall provide the user with the ability to edit their personal profile, including a profile picture, a bio, and contact preferences.  
 - The system shall provide the user with the ability to recover their account via password reset functionality using the registered email.  
 - The system shall provide the user with the ability to log out from any page where they are authenticated.  
 
-b) Restaurant Listings & Search:  
+**b) Restaurant Listings & Search**:  
 - The system shall display a list of restaurants including name, cuisine type, average rating, and a thumbnail image.  
 - The system shall provide the user with the ability to filter restaurants by location, food category, and rating.  
 - The system shall provide the user with the ability to search for restaurants using a search bar with name-based autocomplete.  
 
-c) Restaurant Details & Reviews:  
+**c) Restaurant Details & Reviews**:  
 - The system shall display a detailed restaurant profile including name, description, address, photos, reviews, and available promotions.  
 - The system shall provide the user with the ability to submit a review including a rating between 1 and 5 stars and a comment.  
 - The system shall provide the user with the ability to edit or delete their own reviews.  
 - The system shall calculate and display the average rating of each restaurant based on submitted user reviews.  
 
-d) Points & Rewards System:  
+**d) Points & Rewards System**:  
 - After a valid review submission, the system shall assign points to the user.  
 - The system shall provide the user with the ability to view their current points and the history of point-earning actions.  
 - The system shall provide the user with the ability to redeem their points for available discounts offered by participating restaurants.  
 
-e) Restaurant Owner Features:  
+**e) Restaurant Owner Features**:  
 - The system shall provide business owners with the ability to register a restaurant by submitting business information and uploading images.  
 - The system shall provide restaurant owners with the ability to edit their restaurant profile including menus, description, and contact information.  
 - The system shall display analytics to restaurant owners including number of views, reviews, and rating trends.  
 
-f) Recommendations & Responsiveness:  
+**f) Recommendations & Responsiveness**:  
 - The system shall suggest restaurants to the user based on location and previous interactions.  
 - The system shall display all pages correctly on mobile phones, tablets, and desktop browsers without losing access to any main features.  
 
 
-## 3.2 Usability Requirements
+  ## 3.2 Usability Requirements
 
-a) Registration Speed:  
+**a) Registration Speed**:  
 - The system shall allow a new user to complete the registration process within 2 minutes in 90% of the usability tests.  
 
-b) Search Performance:  
+**b) Search Performance**:  
 - The system shall display restaurant search results within 3 seconds after entering a search term in at least 90% of cases.  
 
-c) Mobile Usability:  
+**c) Mobile Usability**:  
 - The system shall be usable from mobile devices with all core functionalities available and no horizontal scrolling in standard resolutions.  
 
-d) Navigation Intuitiveness:  
+**d) Navigation Intuitiveness**:  
 - The system shall provide intuitive navigation such that at least 85% of first-time users can locate the restaurant review section without external help.  
 
-e) Visual Feedback:  
-- The system shall provide visual feedback (loading indicators, confirmation messages) for user actions within 1 second in at least 95% of cases.  
+**e) Visual Feedback**:  
+- The system shall provide visual feedback (loading indicators, confirmation messages) for user actions within 1 second in at least 95% of cases.
+  
 
+  ## 3.3. Logical database requirements
+The Dely application will require a relational database to store, organize, and retrieve information related to users, restaurants, reviews, reward points, and other system entities. Below are the logical requirements, organized according to the specified items:
+
+**a) Types of information used by various functions**:
+
+The system will handle the following types of data:
+
+* Users: name, email, password, registration date, accumulated points.
+
+* Restaurants: name, address, food category, description, images.
+
+* Reviews: user who posted it, related restaurant, rating (1 to 5), text, date, number of likes and reports.
+
+* Points system: points earned by actions (reviewing, sharing), points usage history.
+
+* Administrators: access credentials and moderation permissions.
+
+* User-restaurant relationships: favorites, previous reviews, frequent visits.
+
+
+**b) Frequency of use**:
+
+* The users, restaurants, and reviews tables will be queried frequently by end users.
+
+* The points table will be updated every time a review is submitted.
+
+* Write operations (insert/update) will occur often in reviews and points; the restaurants table will be updated less frequently (mainly by business owners).
+
+
+**c) Accessing capabilities**:
+
+* Regular users will only access their own personal data and public information about restaurants and reviews.
+
+* Restaurant owners will be able to view and edit only the data related to their own restaurant.
+
+* Administrators will have full access to all entities for moderation purposes.
+
+* Access levels will be managed using Django's built-in role and permission system.
+
+
+**d) Data entities and their relationships**:
+
+Key relationships between entities include:
+
+* One user can create many reviews → one-to-many relationship.
+
+* One restaurant can have many reviews → one-to-many relationship.
+
+* A user can mark multiple restaurants as favorites, and a restaurant can be favorited by many users → many-to-many relationship.
+
+* A user earns points through actions like writing reviews → one-to-many relationship.
+
+* A restaurant is linked to one owner (a user with a special role) → one-to-one or one-to-many relationship (depending on the business logic).
+
+
+**e) Integrity constraints**:
+
+* All reviews must be linked to valid users and restaurants.
+
+* A user cannot submit more than one review for the same restaurant on the same day.
+
+* Ratings must strictly be within the 1–5 range.
+
+* If a user account is deleted, their reviews will not be erased but instead marked as "anonymous" or inactive.
+
+* Primary and foreign keys will be enforced to maintain referential integrity between tables.
+
+
+**f) Data retention requirements**:
+
+* User, review, and points data must be retained even if the user stops using the platform, for statistical and historical consistency.
+
+* Reported or moderated reviews will not be deleted but marked as hidden.
+
+* System usage logs (such as points history or activity) must be stored for at least 2 years for audit and analysis purposes.
+
+   ## 3.4. Constraints
+
+1. The development shall be carried out using Django with Python, as it is the technology defined by the team.
+
+2. The database shall be implemented using Django's built-in tool.
+
+3. The system must be accessible from modern browsers.
+
+4. All communication between client and server shall be conducted via HTTPS, and passwords shall be stored using secure hashing algorithms.
+
+5. The development time must align with the academic calendar and available human resources, with no possibility of extending beyond the semester.
