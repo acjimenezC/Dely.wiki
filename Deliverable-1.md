@@ -307,5 +307,5 @@ Key relationships between entities include:
 
 ## 4. Video Dely
 
-https://github.com/user-attachments/assets/2b855509-8dd7-44dd-9909-a6f04e0d94e2
+https://youtu.be/2IsMY7j5iTo
 
