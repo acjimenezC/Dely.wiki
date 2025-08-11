@@ -1,6 +1,6 @@
 ![DELY 1](https://github.com/user-attachments/assets/28958af4-efbd-466d-9231-1b6116c6b9b7)
 
-# Welcome to the Deli wiki!
+# Welcome to the Dely wiki!
 
 
 
