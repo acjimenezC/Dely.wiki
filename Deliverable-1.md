@@ -304,3 +304,8 @@ Key relationships between entities include:
 4. All communication between client and server shall be conducted via HTTPS, and passwords shall be stored using secure hashing algorithms.
 
 5. The development time must align with the academic calendar and available human resources, with no possibility of extending beyond the semester.
+
+## Video Dely
+
+https://github.com/user-attachments/assets/2b855509-8dd7-44dd-9909-a6f04e0d94e2
+
