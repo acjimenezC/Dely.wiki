@@ -8,11 +8,12 @@
 ## 1.2. Component Diagram 
 
 <img width="741" height="551" alt="diagramaDeComponentes2 drawio" src="https://github.com/user-attachments/assets/aeaa439d-ce40-4027-a668-a50174253aa0" />
-###  **Hecho en: Drawio**
+
+### **Hecho en: Drawio**
 
 ## 1.3. Data Model
 
 <img width="1030" height="636" alt="MySQL_demo_physical_data_model-2025-09-05_16-54" src="https://github.com/user-attachments/assets/659aae0e-8692-4670-86af-73a93662ed6d" />
-###  **Hecho en: Vertabelo**
+### **Hecho en: Vertabelo**
 
 
