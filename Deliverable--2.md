@@ -9,4 +9,5 @@
 
 <img width="741" height="551" alt="diagramaDeComponentes2 drawio" src="https://github.com/user-attachments/assets/aeaa439d-ce40-4027-a668-a50174253aa0" />
 
+## 1.3. Data Model
 
