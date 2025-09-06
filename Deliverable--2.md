@@ -27,5 +27,14 @@
 
 <img width="1030" height="636" alt="MySQL_demo_physical_data_model-2025-09-05_16-54" src="https://github.com/user-attachments/assets/659aae0e-8692-4670-86af-73a93662ed6d" />
 
+### 1.3.1 Implementation Description - Dely
+
+| Module / File | Main Content | Description |
+|---------------|--------------|-------------|
+| **dely (main project)** | `manage.py`, `db.sqlite3`, `requirements.txt` | Core of the Django project. Contains the management file, the database, and main dependencies (`Django`, `Pillow`, `Matplotlib`, `Redis`, `Celery`). |
+| **account** | `templates (login, signup, profile, points, redeem)`, `views.py`, `models.py` | Manages user accounts: registration, login, profile, points, and redemptions. Includes views (`signup`, `login`, `logout`, `profile_edit`, `points_dashboard`, `redeem`) and models (`Profile`, `PointTransaction`, `Redemption`). |
+| **appdely** | `templates (business_list, business_detail, add_review)`, `views.py`, `models.py` | Handles businesses and reviews. Views allow listing businesses, viewing details, and adding reviews. Models include `Restaurant` and `Review`. |
+| **promotions** | `templates (promos, promo_detail)`, `views.py`, `models.py` | Manages app promotions. Includes views (`promos_list`, `promo_detail`) and the `Promotion` model. |
+| **static** | `CSS`, `JS` | Static files providing styling and dynamic behavior to the interface. |
 
 
