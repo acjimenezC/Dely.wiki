@@ -16,9 +16,9 @@
 | **static** | `CSS`, `JS` | Static files providing styling and dynamic behavior to the interface. |
 
 [diagrama_Implementacion_2.pdf](https://github.com/user-attachments/files/22181093/diagrama_Implementacion_2.pdf) 
-
+---
 ## 1.2. Component Diagram 
-
+---
 <img width="741" height="551" alt="diagramaDeComponentes2 drawio" src="https://github.com/user-attachments/assets/aeaa439d-ce40-4027-a668-a50174253aa0" />
 
 ---
@@ -34,12 +34,13 @@
 | **Points Dashboard** | `points_dashboard` | Displays accumulated and redeemable user points. |
 | **Redeem Points** | `redeem` | Function that allows converting points into rewards. |
 
-
+---
 
 ## 1.3. Data Model
 
 <img width="1030" height="636" alt="MySQL_demo_physical_data_model-2025-09-05_16-54" src="https://github.com/user-attachments/assets/659aae0e-8692-4670-86af-73a93662ed6d" />
 
+---
 ### 1.3.1 "Database Model - AppDely"
 
 
@@ -54,7 +55,7 @@
 | **appedly_review** | Reviews written by users about restaurants. | `id` (PK), `text`, `rating`, `restaurant` (FK to appedly_restaurant), `user_id` (FK to account_user), `created_at` |
 ---
 
-### Relationships (Summary)
+### 1.3.2 Relationships (Summary)
 
 - **account_user → account_profile**  
   A user can have one profile (**one-to-one**).
