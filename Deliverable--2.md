@@ -3,6 +3,8 @@
 
 <img width="1281" height="1062" alt="image" src="https://github.com/user-attachments/assets/84a77bfb-ee5b-4899-915e-2ae8bf67b210" />
 
+---
+
 ### 1.1.1 Implementation Description - Dely
 
 | Module / File | Main Content | Description |
@@ -19,6 +21,7 @@
 
 <img width="741" height="551" alt="diagramaDeComponentes2 drawio" src="https://github.com/user-attachments/assets/aeaa439d-ce40-4027-a668-a50174253aa0" />
 
+---
 ### 1.2.1 Component Description - Dely
 
 | Component | Main Interfaces | Description |
