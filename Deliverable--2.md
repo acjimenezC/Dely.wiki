@@ -39,8 +39,7 @@
 
 ### 1.3.1 "Database Model - AppDely"
 
-
-# 📌 Entities and Attributes (in English)
+### Entities and Attributes 
 
 | Entity | Description | Main Attributes |
 |--------|-------------|------------------|
@@ -51,10 +50,9 @@
 | **promociones_promotion** | Promotions published on the platform. | `id` (PK), `title`, `description`, `image` |
 | **appedly_restaurant** | Restaurants available in the application. | `id` (PK), `name`, `image`, `description` |
 | **appedly_review** | Reviews written by users about restaurants. | `id` (PK), `text`, `rating`, `restaurant` (FK to appedly_restaurant), `user_id` (FK to account_user), `created_at` |
-
 ---
 
-# 🔗 Relationships (Summary)
+### Relationships (Summary)
 
 - **account_user → account_profile**  
   A user can have one profile (**one-to-one**).
