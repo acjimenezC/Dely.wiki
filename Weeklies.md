@@ -153,3 +153,148 @@
 
 **What should we stop doing?**
 * Stop preparing all the documentation until the last few days before delivery. We must maintain stable documentation throughout the project's development.
+
+# Sprint 02
+1. What did you do last week?
+2. What are you going to do this week?
+3. Are there any obstacles in the way?
+
+## Week 01 (August 20)
+
+<details>
+  <summary>Andres Toro</summary>
+
+1. Designed the initial database schema.
+
+2. Implement backend for user registration and DB connection.
+
+3. Minor issues with migrations.
+ 
+</details>
+
+<details>
+  <summary>Fabian Buritica</summary>
+
+1. Created wireframes for login and registration.
+
+2. Develop UI for login/registration forms.
+
+3. Adjusting CSS to match design.
+  
+</details>
+
+<details>
+  <summary>Anyela Jimenez</summary>
+  
+1. Reviewed database structure for authentication.
+
+2. Implement input validation and unit tests.
+
+3. Syncing test data with backend changes.
+ 
+</details>
+
+## Week 02 (August 27)
+
+<details>
+  <summary>Andres Toro</summary>
+
+1. Completed user registration backend.
+
+2. Implement rating model and DB storage.
+
+3. Handling average calculation efficiently.
+ 
+</details>
+
+<details>
+  <summary>Fabian Buritica</summary>
+
+1. Built registration/login UI.
+
+2. Create UI for star ratings and averages.
+
+3. Making stars interactive on frontend.
+  
+</details>
+
+<details>
+  <summary>Anyela Jimenez</summary>
+  
+1. Finished authentication tests.
+
+2. Test rating submissions and averages.
+
+3. Need sample data from backend.
+ 
+</details>
+
+## Week 03 (September 3)
+
+<details>
+  <summary>Andres Toro</summary>
+
+1. Developed rating backend.
+
+2. Implement photo upload and storage.
+
+3. File storage configuration.
+ 
+</details>
+
+<details>
+  <summary>Fabian Buritica</summary>
+
+1. Designed rating UI.
+
+2. Build gallery UI for business photos.
+
+3. Displaying multiple images responsively.
+  
+</details>
+
+<details>
+  <summary>Anyela Jimenez</summary>
+  
+1. Tested ratings.
+
+2. Test uploads, resizing, and gallery display.
+
+3. Handling large images.
+ 
+</details>
+
+## Week 04 (September 10)
+
+<details>
+  <summary>Andres Toro</summary>
+
+1. Completed photo upload backend.
+
+2. Implement backend for user registration and DB connection.
+
+3. Minor issues with migrations.
+ 
+</details>
+
+<details>
+  <summary>Fabian Buritica</summary>
+
+1. Created wireframes for login and registration.
+
+2. Develop UI for login/registration forms.
+
+3. Adjusting CSS to match design.
+  
+</details>
+
+<details>
+  <summary>Anyela Jimenez</summary>
+  
+1. Reviewed database structure for authentication.
+
+2. Implement input validation and unit tests.
+
+3. Syncing test data with backend changes.
+ 
+</details>
