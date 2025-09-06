@@ -39,7 +39,6 @@
 
 ### 1.3.1 "Database Model - AppDely"
 
-### Entities and Attributes 
 
 | Entity | Description | Main Attributes |
 |--------|-------------|------------------|
