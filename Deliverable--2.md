@@ -90,6 +90,9 @@
 
 [README.txt](https://github.com/user-attachments/files/22191966/README.txt)
 
+![Imagen de WhatsApp 2025-09-06 a las 17 13 03_63f3f719](https://github.com/user-attachments/assets/d99264f1-eab7-4183-a6c5-f52388daa747)
+
+<img width="1461" height="251" alt="image" src="https://github.com/user-attachments/assets/16f37321-8208-49d2-ad64-c40f74cd3fa8" />
 
 
 
