@@ -269,11 +269,11 @@
 <details>
   <summary>Andres Toro</summary>
 
-1. Completed photo upload backend.
+1. Created the main page and set up the database with the initial business information.
 
-2. Implement backend for user registration and DB connection.
+2. Work on displaying business locations on the page and start integrating the search function for places.
 
-3. Minor issues with migrations.
+3. Need to confirm the best way to show the map/location
  
 </details>
 
@@ -291,10 +291,10 @@
 <details>
   <summary>Anyela Jimenez</summary>
   
-1. Reviewed database structure for authentication.
+1. Added reviews, showed photos of businesses, and contact information.
 
-2. Implement input validation and unit tests.
+2. Improve the reviews section by allowing new reviews to be created and show the average rating of each business.
 
-3. Syncing test data with backend changes.
+3. Some difficulty managing business images and linking them to multiple reviews.
  
 </details>
