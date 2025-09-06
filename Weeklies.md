@@ -298,3 +298,14 @@
 3. Some difficulty managing business images and linking them to multiple reviews.
  
 </details>
+
+## Retrospective
+
+**What should we continue to do?**
+* Keep collaborating as a team, dividing tasks clearly, and helping each other when someone has a problem.
+
+**What should we start doing?**
+* Start testing features earlier to find issues faster and improve how we organize priorities.
+
+**What should we stop doing?**
+* Stop leaving some tasks unfinished before moving to new ones, so we keep better focus.
