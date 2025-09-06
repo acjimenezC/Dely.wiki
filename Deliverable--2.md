@@ -15,7 +15,6 @@
 | **promotions** | `templates (promos, promo_detail)`, `views.py`, `models.py` | Manages app promotions. Includes views (`promos_list`, `promo_detail`) and the `Promotion` model. |
 | **static** | `CSS`, `JS` | Static files providing styling and dynamic behavior to the interface. |
 
-[diagrama_Implementacion_2.pdf](https://github.com/user-attachments/files/22181093/diagrama_Implementacion_2.pdf) 
 ---
 ## 1.2. Component Diagram 
 ---
@@ -43,6 +42,7 @@
 ---
 ### 1.3.1 "Database Model - AppDely"
 
+---
 
 | Entity | Description | Main Attributes |
 |--------|-------------|------------------|
