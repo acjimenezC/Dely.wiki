@@ -42,127 +42,37 @@
 
 # 📌 Entities and Attributes (in English)
 
-<details>
-<summary>📂 account_user</summary>
-
-Represents registered users in the system.  
-**Main Attributes:**  
-- `id` (PK)  
-- `username`  
-- `email`  
-- `password`  
-- `date_joined`  
-
-</details>
-
-<details>
-<summary>📂 account_profile</summary>
-
-Additional user information (profile).  
-**Main Attributes:**  
-- `id` (PK)  
-- `user_id` (FK to account_user)  
-- `avatar`  
-- `bio`  
-
-</details>
-
-<details>
-<summary>📂 account_point_transaction</summary>
-
-Point transactions associated with a profile.  
-**Main Attributes:**  
-- `id` (PK)  
-- `profile_id` (FK)  
-- `amount`  
-- `created_at`  
-
-</details>
-
-<details>
-<summary>📂 account_redemption</summary>
-
-Records of rewards redeemed by a profile.  
-**Main Attributes:**  
-- `id` (PK)  
-- `profile_id` (FK)  
-- `reward`  
-- `created`  
-
-</details>
-
-<details>
-<summary>📂 promociones_promotion</summary>
-
-Promotions published on the platform.  
-**Main Attributes:**  
-- `id` (PK)  
-- `title`  
-- `description`  
-- `image`  
-
-</details>
-
-<details>
-<summary>📂 appedly_restaurant</summary>
-
-Restaurants available in the application.  
-**Main Attributes:**  
-- `id` (PK)  
-- `name`  
-- `image`  
-- `description`  
-
-</details>
-
-<details>
-<summary>📂 appedly_review</summary>
-
-Reviews written by users about restaurants.  
-**Main Attributes:**  
-- `id` (PK)  
-- `text`  
-- `rating`  
-- `restaurant` (FK to appedly_restaurant)  
-- `user_id` (FK to account_user)  
-- `created_at`  
-
-</details>
+| Entity | Description | Main Attributes |
+|--------|-------------|------------------|
+| **account_user** | Represents registered users in the system. | `id` (PK), `username`, `email`, `password`, `date_joined` |
+| **account_profile** | Additional user information (profile). | `id` (PK), `user_id` (FK to account_user), `avatar`, `bio` |
+| **account_point_transaction** | Point transactions associated with a profile. | `id` (PK), `profile_id` (FK), `amount`, `created_at` |
+| **account_redemption** | Records of rewards redeemed by a profile. | `id` (PK), `profile_id` (FK), `reward`, `created` |
+| **promociones_promotion** | Promotions published on the platform. | `id` (PK), `title`, `description`, `image` |
+| **appedly_restaurant** | Restaurants available in the application. | `id` (PK), `name`, `image`, `description` |
+| **appedly_review** | Reviews written by users about restaurants. | `id` (PK), `text`, `rating`, `restaurant` (FK to appedly_restaurant), `user_id` (FK to account_user), `created_at` |
 
 ---
 
 # 🔗 Relationships (Summary)
 
-<details>
-<summary>account_user → account_profile</summary>
-A user can have one profile (**one-to-one**).
-</details>
+- **account_user → account_profile**  
+  A user can have one profile (**one-to-one**).
 
-<details>
-<summary>account_profile → account_point_transaction</summary>
-A profile can have multiple point transactions (**one-to-many**).
-</details>
+- **account_profile → account_point_transaction**  
+  A profile can have multiple point transactions (**one-to-many**).
 
-<details>
-<summary>account_profile → account_redemption</summary>
-A profile can perform multiple reward redemptions (**one-to-many**).
-</details>
+- **account_profile → account_redemption**  
+  A profile can perform multiple reward redemptions (**one-to-many**).
 
-<details>
-<summary>account_user → appedly_review</summary>
-A user can write multiple reviews (**one-to-many**).
-</details>
+- **account_user → appedly_review**  
+  A user can write multiple reviews (**one-to-many**).
 
-<details>
-<summary>appedly_restaurant → appedly_review</summary>
-A restaurant can receive multiple reviews (**one-to-many**).
-</details>
+- **appedly_restaurant → appedly_review**  
+  A restaurant can receive multiple reviews (**one-to-many**).
 
-<details>
-<summary>promociones_promotion</summary>
-This table is independent (no relationships with other tables).
-</details>
-
+- **promociones_promotion**  
+  This table is independent (no relationships with other tables).
 
 
 
