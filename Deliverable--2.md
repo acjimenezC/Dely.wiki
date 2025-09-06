@@ -84,4 +84,12 @@
 
 <img width="699" height="556" alt="image" src="https://github.com/user-attachments/assets/59719b0a-e91f-4663-be70-53bb158907ee" />
 
+# 3. Repository 
+
+[requirements.txt](https://github.com/user-attachments/files/22191952/requirements.txt)
+
+[README.txt](https://github.com/user-attachments/files/22191966/README.txt)
+
+
+
 
