@@ -37,6 +37,132 @@
 
 <img width="1030" height="636" alt="MySQL_demo_physical_data_model-2025-09-05_16-54" src="https://github.com/user-attachments/assets/659aae0e-8692-4670-86af-73a93662ed6d" />
 
+### 1.3.1 "Database Model - AppDely"
+
+
+# 📌 Entities and Attributes (in English)
+
+<details>
+<summary>📂 account_user</summary>
+
+Represents registered users in the system.  
+**Main Attributes:**  
+- `id` (PK)  
+- `username`  
+- `email`  
+- `password`  
+- `date_joined`  
+
+</details>
+
+<details>
+<summary>📂 account_profile</summary>
+
+Additional user information (profile).  
+**Main Attributes:**  
+- `id` (PK)  
+- `user_id` (FK to account_user)  
+- `avatar`  
+- `bio`  
+
+</details>
+
+<details>
+<summary>📂 account_point_transaction</summary>
+
+Point transactions associated with a profile.  
+**Main Attributes:**  
+- `id` (PK)  
+- `profile_id` (FK)  
+- `amount`  
+- `created_at`  
+
+</details>
+
+<details>
+<summary>📂 account_redemption</summary>
+
+Records of rewards redeemed by a profile.  
+**Main Attributes:**  
+- `id` (PK)  
+- `profile_id` (FK)  
+- `reward`  
+- `created`  
+
+</details>
+
+<details>
+<summary>📂 promociones_promotion</summary>
+
+Promotions published on the platform.  
+**Main Attributes:**  
+- `id` (PK)  
+- `title`  
+- `description`  
+- `image`  
+
+</details>
+
+<details>
+<summary>📂 appedly_restaurant</summary>
+
+Restaurants available in the application.  
+**Main Attributes:**  
+- `id` (PK)  
+- `name`  
+- `image`  
+- `description`  
+
+</details>
+
+<details>
+<summary>📂 appedly_review</summary>
+
+Reviews written by users about restaurants.  
+**Main Attributes:**  
+- `id` (PK)  
+- `text`  
+- `rating`  
+- `restaurant` (FK to appedly_restaurant)  
+- `user_id` (FK to account_user)  
+- `created_at`  
+
+</details>
+
+---
+
+# 🔗 Relationships (Summary)
+
+<details>
+<summary>account_user → account_profile</summary>
+A user can have one profile (**one-to-one**).
+</details>
+
+<details>
+<summary>account_profile → account_point_transaction</summary>
+A profile can have multiple point transactions (**one-to-many**).
+</details>
+
+<details>
+<summary>account_profile → account_redemption</summary>
+A profile can perform multiple reward redemptions (**one-to-many**).
+</details>
+
+<details>
+<summary>account_user → appedly_review</summary>
+A user can write multiple reviews (**one-to-many**).
+</details>
+
+<details>
+<summary>appedly_restaurant → appedly_review</summary>
+A restaurant can receive multiple reviews (**one-to-many**).
+</details>
+
+<details>
+<summary>promociones_promotion</summary>
+This table is independent (no relationships with other tables).
+</details>
+
 
 
 
