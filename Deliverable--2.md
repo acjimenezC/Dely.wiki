@@ -1,5 +1,63 @@
 # 1. Architecture & Data 
-## 1.1. Deployment Diagram
+## 1.1 deployment diagram
+<img width="3186" height="789" alt="diagrama diagrama" src="https://github.com/user-attachments/assets/bc667972-2dcf-4d16-b70e-55dff4f7800b" />
+## Deployment Diagram – Dely Project
+
+The deployment diagram shows how the **Dely** system is physically organized and how its components interact across devices, servers, and external services.
+
+### 1.1.1 Client Devices
+- **PC (Windows/MacOS)** with a web browser.  
+- **Mobile devices (Android/iOS)** with a web browser.  
+- Both connect to the application server through **HTTP**.
+
+### 1.1.2. Application Server (Windows)
+The application server runs on **Windows** and provides the execution environment for the Dely system.  
+
+**Installed on the operating system:**
+- Python (programming language)  
+- pip (package manager)  
+- git (version control system)  
+
+**Installed from the project (requirements.txt):**
+- Django (framework)  
+- Pillow (image processing)  
+- matplotlib (data visualization)  
+- Redis (cache and queues)  
+- Celery (asynchronous task management)  
+
+### 1.1.3. Dely Django Project
+The Django project **Dely** runs inside the server and contains the following apps:
+
+- **account**  
+  - Manages users and profiles.  
+  - Includes the **points system** (PointTransaction, Redemption).  
+
+- **appdely**  
+  - Manages restaurants and reviews.  
+
+- **promociones**  
+  - Manages restaurant promotions.  
+
+Each app contains **templates (HTML files)**, **views (functions)**, and **models (database entities)**.  
+
+### 1.1.4. Database (SQLite3 / PostgreSQL)
+The database stores the system information:  
+- User/Profile + Points  
+- Restaurant/Review  
+- Promotion  
+
+### 1.1.5. External Services
+The application server also connects to external services via **HTTP**:
+- **Bootstrap Server** → for CSS styles.  
+- **Gemini Server** → for AI-based recommendations.  
+
+---
+
+**Summary:**  
+The deployment diagram of **Dely** illustrates how clients (PC and mobile) interact with the application server running on Windows, how the Django project is structured into apps (account, appdely, promociones), how data is stored in the database, and how external services (Bootstrap, Gemini) are integrated.
+
+
+## 1.1 Implemention Diagram (opcional)
 
 <img width="1281" height="1062" alt="image" src="https://github.com/user-attachments/assets/84a77bfb-ee5b-4899-915e-2ae8bf67b210" />
 
