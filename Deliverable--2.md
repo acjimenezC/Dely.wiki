@@ -2,7 +2,7 @@
 ## 1.1 deployment diagram
 <img width="3186" height="789" alt="diagrama diagrama" src="https://github.com/user-attachments/assets/bc667972-2dcf-4d16-b70e-55dff4f7800b" />
 
-deploment diagram[diagramadespliguege.pdf](https://github.com/user-attachments/files/22213006/diagramadespliguege.pdf)
+deploment diagram [diagramadespliguege.pdf](https://github.com/user-attachments/files/22213006/diagramadespliguege.pdf)
 
 The deployment diagram shows how the **Dely** system is physically organized and how its components interact across devices, servers, and external services.
 
