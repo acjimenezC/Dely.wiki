@@ -54,7 +54,7 @@ The application server also connects to external services via **HTTP**:
 
 ---
 
-### **Summary:**  
+### Summary:
 The deployment diagram of **Dely** illustrates how clients (PC and mobile) interact with the application server running on Windows, how the Django project is structured into apps (account, appdely, promociones), how data is stored in the database, and how external services (Bootstrap, Gemini) are integrated.
 ---
 
