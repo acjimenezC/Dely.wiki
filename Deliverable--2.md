@@ -1,7 +1,8 @@
 # 1. Architecture & Data 
 ## 1.1 deployment diagram
 <img width="3186" height="789" alt="diagrama diagrama" src="https://github.com/user-attachments/assets/bc667972-2dcf-4d16-b70e-55dff4f7800b" />
-## Deployment Diagram – Dely Project
+
+deploment diagram[diagramadespliguege.pdf](https://github.com/user-attachments/files/22213006/diagramadespliguege.pdf)
 
 The deployment diagram shows how the **Dely** system is physically organized and how its components interact across devices, servers, and external services.
 
@@ -55,7 +56,7 @@ The application server also connects to external services via **HTTP**:
 
 **Summary:**  
 The deployment diagram of **Dely** illustrates how clients (PC and mobile) interact with the application server running on Windows, how the Django project is structured into apps (account, appdely, promociones), how data is stored in the database, and how external services (Bootstrap, Gemini) are integrated.
-
+---
 
 ## 1.1 Implemention Diagram (opcional)
 
