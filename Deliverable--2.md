@@ -54,13 +54,13 @@ The application server also connects to external services via **HTTP**:
 
 ---
 
-## 1.1 Implemention Diagram (opcional)
+## 1.1.6 Implemention Diagram (opcional)
 
 <img width="1281" height="1062" alt="image" src="https://github.com/user-attachments/assets/84a77bfb-ee5b-4899-915e-2ae8bf67b210" />
 
 ---
 
-### 1.1.1 Implementation Description - Dely
+### 1.1.7 Implementation Description - Dely
 
 | Module / File | Main Content | Description |
 |---------------|--------------|-------------|
