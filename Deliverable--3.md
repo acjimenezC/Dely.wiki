@@ -12,4 +12,9 @@ deploment diagram [diagramadespliguege.pdf](https://github.com/user-attachments/
 
 <img width="1030" height="636" alt="MySQL_demo_physical_data_model-2025-09-05_16-54" src="https://github.com/user-attachments/assets/659aae0e-8692-4670-86af-73a93662ed6d" />
 
+# 2. Corporate Image
+<img width="351" height="351" alt="delySinfondo" src="https://github.com/user-attachments/assets/c4342af4-600f-4e2e-8742-d25e4e96414b" />
+
+## 2.1 Slogan
+
 
