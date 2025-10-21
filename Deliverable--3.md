@@ -16,5 +16,7 @@ deploment diagram [diagramadespliguege.pdf](https://github.com/user-attachments/
 <img width="351" height="351" alt="delySinfondo" src="https://github.com/user-attachments/assets/c4342af4-600f-4e2e-8742-d25e4e96414b" />
 
 ## 2.1 Slogan
+"Your guide to local flavor, powered by your reviews."
 
+## 2.2 Color Palette
 
