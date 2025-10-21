@@ -21,7 +21,6 @@ deploment diagram [diagramadespliguege.pdf](https://github.com/user-attachments/
 ## 2.2 Color Palette
 <img width="1903" height="915" alt="image" src="https://github.com/user-attachments/assets/482d6175-8f65-4a02-af6c-8923b5742931" />
 
-## 🎨 **Dely Color Palette**
 
 | **Color Name** | **Sample** | **HEX Code** | **Usage** |
 |----------------|:----------:|--------------|------------|
