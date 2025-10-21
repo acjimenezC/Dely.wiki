@@ -19,4 +19,21 @@ deploment diagram [diagramadespliguege.pdf](https://github.com/user-attachments/
 "Your guide to local flavor, powered by your reviews."
 
 ## 2.2 Color Palette
+<img width="1903" height="915" alt="image" src="https://github.com/user-attachments/assets/482d6175-8f65-4a02-af6c-8923b5742931" />
+
+## 🎨 **Dely Color Palette**
+
+| **Color Name** | **Sample** | **HEX Code** | **Usage** |
+|----------------|:----------:|--------------|------------|
+| Primary Red | ![#E53935](https://via.placeholder.com/20/E53935/E53935.png) | `#E53935` | Main buttons, highlights, and icons |
+| Light Red | ![#F56C6C](https://via.placeholder.com/20/F56C6C/F56C6C.png) | `#F56C6C` | Hover and active button states |
+| Light Gray | ![#F5F5F5](https://via.placeholder.com/20/F5F5F5/F5F5F5.png) | `#F5F5F5` | Page background |
+| Medium Gray | ![#BDBDBD](https://via.placeholder.com/20/BDBDBD/BDBDBD.png) | `#BDBDBD` | Borders, dividers, secondary text |
+| White | ![#FFFFFF](https://via.placeholder.com/20/FFFFFF/FFFFFF.png) | `#FFFFFF` | Card and section backgrounds |
+| Soft Black | ![#212121](https://via.placeholder.com/20/212121/212121.png) | `#212121` | Main text and titles |
+| Star Yellow | ![#FFD54F](https://via.placeholder.com/20/FFD54F/FFD54F.png) | `#FFD54F` | Rating stars |
+
+
+
+
 
