@@ -309,3 +309,106 @@
 
 **What should we stop doing?**
 * Stop leaving some tasks unfinished before moving to new ones, so we keep better focus.
+
+# Sprint 03
+1. What did you do last week?  
+2. What are you going to do this week?  
+3. Are there any obstacles in the way?  
+
+## Week 01 (September 17)
+
+<details>
+  <summary>Andres Toro</summary>
+
+1. Updated the color palette in the main styles and ensured consistency across all pages.  
+2. Helped integrate the sidebar filter logic with the backend.  
+3. Minor issues with CSS overrides in some components.
+
+</details>
+
+<details>
+  <summary>Fabian Buritica</summary>
+
+1. Implemented the frontend layout for promotions and news sections.  
+2. Connected the promotions section to display dynamic data from the database.  
+3. Difficulty aligning some design elements after palette change.
+
+</details>
+
+<details>
+  <summary>Anyela Jimenez</summary>
+
+1. Updated UI components with the new color palette.  
+2. Verified that diagrams remained consistent with previous sprint documentation.  
+3. None.
+
+</details>
+
+## Week 02 (September 24)
+
+<details>
+  <summary>Andres Toro</summary>
+
+1. Developed backend endpoints for promotions and news management.  
+2. Integrated database connections for the new modules.  
+3. Handling duplicated data during initial DB filling.
+
+</details>
+
+<details>
+  <summary>Fabian Buritica</summary>
+
+1. Improved the sidebar filter interface (categories, rating, and location).  
+2. Connected the filter with backend queries to show relevant businesses.  
+3. Performance issues when applying multiple filters at once.
+
+</details>
+
+<details>
+  <summary>Anyela Jimenez</summary>
+
+1. Filled the database with initial business, promotions, and news data.  
+2. Tested data display consistency in all modules.  
+3. None.
+
+</details>
+
+## Week 03 (October 1)
+
+<details>
+  <summary>Andres Toro</summary>
+
+1. Finalized backend logic for the lateral filter.  
+2. Supported integration testing between the frontend and backend for promotions and filters.  
+3. Needed to optimize database queries.
+
+</details>
+
+<details>
+  <summary>Fabian Buritica</summary>
+
+1. Finalized the design and responsive layout for the promotions and news sections.  
+2. Adjusted styles to match the updated palette across pages.  
+3. Some visual inconsistencies in mobile view.
+
+</details>
+
+<details>
+  <summary>Anyela Jimenez</summary>
+
+1. Conducted user testing for the sidebar filter and promotions/news display.  
+2. Updated documentation to include new features and screenshots.  
+3. None.
+
+</details>
+
+## Retrospective
+
+**What should we continue to do?**  
+* Continue maintaining good communication and dividing tasks clearly to avoid overlapping work.
+
+**What should we start doing?**  
+* Start optimizing the frontend and backend for better performance, especially in filtered searches.
+
+**What should we stop doing?**  
+* Stop delaying UI testing until the end of the sprint — it’s better to test changes progressively.
