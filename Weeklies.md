@@ -412,3 +412,136 @@
 
 **What should we stop doing?**  
 * Stop delaying UI testing until the end of the sprint — it’s better to test changes progressively.
+
+# Sprint 04
+1. What did you do last week?  
+2. What are you going to do this week?  
+3. Are there any obstacles in the way?  
+
+## Week 01 (October 8)
+
+<details>
+  <summary>Andres Toro</summary>
+
+1. Configured and deployed the web application to the production server.  
+2. Set up environment variables and handled deployment issues.  
+3. Encountered minor configuration errors during deployment.
+
+</details>
+
+<details>
+  <summary>Fabian Buritica</summary>
+
+1. Designed and implemented the notification interface for users.  
+2. Integrated visual alerts for new promotions and restaurant updates.  
+3. Minor issues synchronizing notification triggers with backend.
+
+</details>
+
+<details>
+  <summary>Anyela Jimenez</summary>
+
+1. Tested the deployed version and verified that all modules were working correctly.  
+2. Helped review the final deployment configuration and UI consistency.  
+3. None.
+
+</details>
+
+## Week 02 (October 15)
+
+<details>
+  <summary>Andres Toro</summary>
+
+1. Developed the backend logic to manage restaurant locations.  
+2. Integrated Google Maps API for showing restaurant locations.  
+3. Difficulty aligning coordinates with dynamic map markers.
+
+</details>
+
+<details>
+  <summary>Fabian Buritica</summary>
+
+1. Created the frontend section for viewing restaurant menus.  
+2. Linked menu display with database content.  
+3. Formatting issues when showing long item descriptions.
+
+</details>
+
+<details>
+  <summary>Anyela Jimenez</summary>
+
+1. Conducted testing of the location feature and menu visualization.  
+2. Verified that menus and locations loaded correctly on all devices.  
+3. Minor bugs in displaying map markers on mobile.
+
+</details>
+
+## Week 03 (October 22)
+
+<details>
+  <summary>Andres Toro</summary>
+
+1. Implemented backend routes for restaurant registration via email.  
+2. Added email validation and data persistence for new business accounts.  
+3. Handling cases where emails were already registered.
+
+</details>
+
+<details>
+  <summary>Fabian Buritica</summary>
+
+1. Built the registration form UI for restaurant owners.  
+2. Connected the form to backend endpoints for email registration.  
+3. Styling inconsistencies with input validation messages.
+
+</details>
+
+<details>
+  <summary>Anyela Jimenez</summary>
+
+1. Tested restaurant registration flow and validated email-based entries.  
+2. Updated documentation with new registration feature and location module.  
+3. None.
+
+</details>
+
+## Week 04 (October 29)
+
+<details>
+  <summary>Andres Toro</summary>
+
+1. Implemented backend logic to record and analyze restaurant visit data.  
+2. Created endpoints to track views and calculate visit statistics.  
+3. Needed to refine query performance for large datasets.
+
+</details>
+
+<details>
+  <summary>Fabian Buritica</summary>
+
+1. Designed the analytics dashboard to visualize restaurant visits.  
+2. Displayed visit metrics through charts and simple reports.  
+3. Adjusting chart scaling and layout responsiveness.
+
+</details>
+
+<details>
+  <summary>Anyela Jimenez</summary>
+
+1. Conducted system-wide testing of notifications, registration, menus, and analytics.  
+2. Prepared updated documentation and visual report for the sprint.  
+3. None.
+
+</details>
+
+## Retrospective
+
+**What should we continue to do?**  
+* Keep improving the integration between backend and frontend, maintaining stable communication and collaboration.  
+
+**What should we start doing?**  
+* Start monitoring performance and scalability to ensure smooth operation after deployment.  
+
+**What should we stop doing?**  
+* Stop postponing testing until after deployment; continuous testing should be done in every iteration.
+
