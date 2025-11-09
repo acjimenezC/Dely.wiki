@@ -35,12 +35,25 @@
 
 ![diagramaDeComponentes_2](https://github.com/user-attachments/assets/63a36b44-cb8c-4ac6-9823-2c8462598ddd)
 
+The component diagram shows the overall structure of the Appdely application, divided into three main modules:
 
+Appdely: coordinates user interaction with promotions and the authentication system.
+
+Account: manages registration, login, user profiles, and points.
+
+Promotions: manages the promotions, news, and rewards available in the application.
+
+The dependencies between these modules indicate how they communicate through well-defined interfaces (e.g., authentication, profile, and promotions).
 
 ## 2.3. Data Model
 
 <img width="1209" height="621" alt="MySQL_demo_physical_data_model-2025-11-09_11-49" src="https://github.com/user-attachments/assets/1e78e139-2bfa-48e6-9cd8-989ba1bf36f5" />
 
+The data model represents how information is organized within the Appdely database.
+
+It includes entities such as users, promotions, news, and points, showing their relationships and foreign keys.
+
+This diagram defines the structure that allows the three modules to share and query information consistently.
 
 ## 3. Usability analysis
 
