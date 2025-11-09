@@ -29,6 +29,9 @@
 <img width="1321" height="1031" alt="diagrama_despliegue drawio (1)" src="https://github.com/user-attachments/assets/184d9775-d85c-4f8a-88be-12914cb4ad20" />
 
 
+important: The News module was added to complement the promotions system within Appdely.
+
+Its main function is to inform users about relevant updates, such as newly registered restaurants, featured dishes, or special events.
 
 ## 2.2. Component Diagram 
 ---
@@ -45,6 +48,10 @@ Promotions: manages the promotions, news, and rewards available in the applicati
 
 The dependencies between these modules indicate how they communicate through well-defined interfaces (e.g., authentication, profile, and promotions).
 
+important: The News module was added to complement the promotions system within Appdely.
+
+Its main function is to inform users about relevant updates, such as newly registered restaurants, featured dishes, or special events.
+
 ## 2.3. Data Model
 
 <img width="1209" height="621" alt="MySQL_demo_physical_data_model-2025-11-09_11-49" src="https://github.com/user-attachments/assets/1e78e139-2bfa-48e6-9cd8-989ba1bf36f5" />
@@ -54,6 +61,10 @@ The data model represents how information is organized within the Appdely databa
 It includes entities such as users, promotions, news, and points, showing their relationships and foreign keys.
 
 This diagram defines the structure that allows the three modules to share and query information consistently.
+
+important: The News module was added to complement the promotions system within Appdely.
+
+Its main function is to inform users about relevant updates, such as newly registered restaurants, featured dishes, or special events.
 
 ## 3. Usability analysis
 
