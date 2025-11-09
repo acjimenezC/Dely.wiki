@@ -34,7 +34,8 @@
 
 ## 2.3. Data Model
 
-<img width="1030" height="636" alt="MySQL_demo_physical_data_model-2025-09-05_16-54" src="https://github.com/user-attachments/assets/659aae0e-8692-4670-86af-73a93662ed6d" />
+<img width="1209" height="621" alt="MySQL_demo_physical_data_model-2025-11-09_11-49" src="https://github.com/user-attachments/assets/1e78e139-2bfa-48e6-9cd8-989ba1bf36f5" />
+
 
 ## 3. Usability analysis
 
