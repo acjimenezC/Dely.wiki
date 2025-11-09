@@ -30,7 +30,8 @@
 
 ## 2.2. Component Diagram 
 ---
-<img width="694" height="538" alt="diagramaDeComponentes_blanco drawio" src="https://github.com/user-attachments/assets/b9f9c867-48ab-4f13-8789-a6d4b2ff6bdf" />
+
+![diagramaDeComponentes_2](https://github.com/user-attachments/assets/63a36b44-cb8c-4ac6-9823-2c8462598ddd)
 
 
 
