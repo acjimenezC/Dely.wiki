@@ -30,7 +30,8 @@
 
 ## 2.2. Component Diagram 
 ---
-<img width="741" height="551" alt="diagramaDeComponentes2 drawio" src="https://github.com/user-attachments/assets/aeaa439d-ce40-4027-a668-a50174253aa0" />
+
+<img width="694" height="538" alt="diagramaDeComponentes2 drawio (1)" src="https://github.com/user-attachments/assets/fc09e7a3-1200-48a6-a425-886b1c340891" />
 
 ## 2.3. Data Model
 
