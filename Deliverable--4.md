@@ -26,7 +26,9 @@
 
 ## 2.1 deployment diagram
 
-<img width="1311" height="1041" alt="diagrama_despliegue drawio" src="https://github.com/user-attachments/assets/84578d33-dcf9-48b7-b807-9deab3372549" />
+<img width="1321" height="1031" alt="diagrama_despliegue drawio (1)" src="https://github.com/user-attachments/assets/184d9775-d85c-4f8a-88be-12914cb4ad20" />
+
+
 
 ## 2.2. Component Diagram 
 ---
