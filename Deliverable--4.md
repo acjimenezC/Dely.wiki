@@ -28,6 +28,18 @@
 
 <img width="1321" height="1031" alt="diagrama_despliegue drawio (1)" src="https://github.com/user-attachments/assets/184d9775-d85c-4f8a-88be-12914cb4ad20" />
 
+The diagram shows the architecture and deployment of the **Dely Django Project**, an application developed in **Python/Django** that runs in a **Windows** environment.
+
+The server contains the main dependencies (Django, Pillow, Matplotlib, Redis, Celery) and several internal applications:
+- **promotions**: manages promotions and news.
+
+- **properly**: handles restaurants and reviews.
+
+- **account**: manages users, profiles, and points.
+
+The database (SQLite3 or PostgreSQL) stores information about users, points, restaurants, and reviews.
+
+Clients (PC or mobile) access the application via **HTTP**, and the server can interact with other external services such as **Gemini** and **Bootstrap**.
 
 important: The News module was added to complement the promotions system within Appdely.
 
