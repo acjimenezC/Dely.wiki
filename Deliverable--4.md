@@ -25,9 +25,8 @@
 # 2. System design
 
 ## 2.1 deployment diagram
-<img width="3186" height="789" alt="diagrama diagrama" src="https://github.com/user-attachments/assets/bc667972-2dcf-4d16-b70e-55dff4f7800b" />
 
-deploment diagram [diagramadespliguege.pdf](https://github.com/user-attachments/files/22213006/diagramadespliguege.pdf)
+<img width="1311" height="1041" alt="diagrama_despliegue drawio" src="https://github.com/user-attachments/assets/84578d33-dcf9-48b7-b807-9deab3372549" />
 
 ## 2.2. Component Diagram 
 ---
