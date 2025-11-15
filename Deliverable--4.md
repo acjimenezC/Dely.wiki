@@ -1,4 +1,4 @@
-## 1. Project requirements
+# 1. Project requirements
 
 | Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
 |-------------------------|--------------------------|----------------------|---------|
@@ -78,7 +78,7 @@ important: The News module was added to complement the promotions system within 
 
 Its main function is to inform users about relevant updates, such as newly registered restaurants, featured dishes, or special events.
 
-## 3. Usability analysis
+# 3. Usability analysis
 
 | Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
 |------------------------|------------------------------|---------------------------------------|
